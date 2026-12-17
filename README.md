@@ -10,6 +10,11 @@ Semester Ganjil 2026/2027
 
 Dosen: Ahmad Radhy, S.Si., M.Si.
 
+KELOMPOK 7 :
+- Mochamad Baihaqi Faiz Sandia (2042251001)
+- Muhammad Raihan Alfaridzi (2042251007)
+- M. Rohim Tri Anggara (2042251082)
+
 ## 1. Deskripsi Proyek
 
 Proyek ini mengintegrasikan metode pengolahan sinyal digital,
