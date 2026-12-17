@@ -1,0 +1,42 @@
+{
+    "initial_validation_loss": 0.2783944308757782,
+    "best_validation_loss": 0.00551027012988925,
+    "best_step": 1000,
+    "steps": 1200,
+    "lambda_phys": 1.0,
+    "seed": 2028,
+    "labels": {
+        "requested_fraction": 0.1,
+        "actual_fraction": 0.1,
+        "fraction_of_all_train_centers": 0.0992501102779003,
+        "total_blocks": 90,
+        "selected_blocks": 9,
+        "block_size_s": 200,
+        "selected_block_ids": [
+            22,
+            25,
+            39,
+            45,
+            47,
+            60,
+            79,
+            87,
+            89
+        ],
+        "selected_block_starts": [
+            4452,
+            5052,
+            7852,
+            9052,
+            9452,
+            12052,
+            15852,
+            17452,
+            17852
+        ],
+        "labeled_samples": 1800,
+        "unused_tail_samples": 136
+    },
+    "p1_frozen": true,
+    "test_used_for_optimization": false
+}

@@ -1,0 +1,17 @@
+{
+    "experiments": 36,
+    "configurations": 12,
+    "gas_count": 6,
+    "seeds": [
+        2026,
+        2027,
+        2028
+    ],
+    "steps": 600,
+    "lambda_phys": 0.1,
+    "gamma_smoothness": 0.01,
+    "late_batch_labels_used": false,
+    "late_batch_evaluation_performed": false,
+    "checkpoint_selection": "early-batch validation loss",
+    "elapsed_seconds": 84.7534511089325
+}

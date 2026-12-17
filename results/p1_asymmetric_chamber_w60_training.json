@@ -1,0 +1,16 @@
+{
+    "model_name": "p1_asymmetric_chamber_w60",
+    "seed": 2026,
+    "window": 60,
+    "batch_size": 32,
+    "asymmetric": true,
+    "use_chamber": true,
+    "transport_delay_s": 0.0,
+    "guard_s": 22,
+    "initial_validation_loss": 0.11071119725704193,
+    "best_validation_loss": 0.014947484992444516,
+    "best_step": 1150,
+    "training_steps": 1200,
+    "elapsed_seconds": 23.366156800009776,
+    "checkpoint": "models\\p1_asymmetric_chamber_w60.pt"
+}

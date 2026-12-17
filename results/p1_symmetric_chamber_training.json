@@ -1,0 +1,16 @@
+{
+    "model_name": "p1_symmetric_chamber",
+    "seed": 2026,
+    "window": 120,
+    "batch_size": 32,
+    "asymmetric": false,
+    "use_chamber": true,
+    "transport_delay_s": 0.0,
+    "guard_s": 22,
+    "initial_validation_loss": 0.27502375921687566,
+    "best_validation_loss": 0.028490029199904687,
+    "best_step": 1200,
+    "training_steps": 1200,
+    "elapsed_seconds": 46.72102319999249,
+    "checkpoint": "models\\p1_symmetric_chamber.pt"
+}

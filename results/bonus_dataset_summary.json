@@ -1,0 +1,62 @@
+{
+    "dataset": "UCI270",
+    "seed": 2026,
+    "sample_count": 13910,
+    "feature_count": 128,
+    "sensor_count": 16,
+    "features_per_sensor": 8,
+    "batch_count": 10,
+    "gas_count": 6,
+    "gas_mapping": {
+        "1": "Ethanol",
+        "2": "Ethylene",
+        "3": "Ammonia",
+        "4": "Acetaldehyde",
+        "5": "Acetone",
+        "6": "Toluene"
+    },
+    "gas_mapping_source": "EAS module, section 3.3, page 5",
+    "gas_sample_counts": {
+        "1": 2565,
+        "2": 2926,
+        "3": 1641,
+        "4": 1936,
+        "5": 3009,
+        "6": 1833
+    },
+    "batch_sample_counts": {
+        "1": 445,
+        "2": 1244,
+        "3": 1586,
+        "4": 161,
+        "5": 197,
+        "6": 2300,
+        "7": 3613,
+        "8": 294,
+        "9": 470,
+        "10": 3600
+    },
+    "concentration_min_ppm": 1.0,
+    "concentration_max_ppm": 1000.0,
+    "nonfinite_features": 0,
+    "labeled_samples": 1689,
+    "unlabeled_samples": 12221,
+    "labeled_batches": [
+        1,
+        2
+    ],
+    "unlabeled_batches": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+    ],
+    "normalization_batches": [
+        1,
+        2
+    ]
+}

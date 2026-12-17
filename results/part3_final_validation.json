@@ -1,0 +1,664 @@
+{
+    "passed": 163,
+    "failed": 0,
+    "total": 163,
+    "all_passed": true,
+    "experiments": 45,
+    "configurations": 15,
+    "checks": [
+        {
+            "name": "results\\p2_smoke_history.csv",
+            "passed": true
+        },
+        {
+            "name": "results\\p2_smoke_training.json",
+            "passed": true
+        },
+        {
+            "name": "results\\part3_grid_training.csv",
+            "passed": true
+        },
+        {
+            "name": "results\\part3_grid_validation_summary.csv",
+            "passed": true
+        },
+        {
+            "name": "results\\part3_validation_selection.json",
+            "passed": true
+        },
+        {
+            "name": "results\\part3_physics_only_metrics.json",
+            "passed": true
+        },
+        {
+            "name": "results\\part3_physics_only_predictions.npz",
+            "passed": true
+        },
+        {
+            "name": "results\\part3_results.json",
+            "passed": true
+        },
+        {
+            "name": "results\\part3_test_per_seed.csv",
+            "passed": true
+        },
+        {
+            "name": "results\\part3_test_summary.csv",
+            "passed": true
+        },
+        {
+            "name": "results\\part3_test_predictions.npz",
+            "passed": true
+        },
+        {
+            "name": "results\\part3_selected_comparison.csv",
+            "passed": true
+        },
+        {
+            "name": "results\\part3_report_table.csv",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_smoke_loss.png",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_smoke_prediction.png",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_grid_validation_heatmap.png",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_physics_only_validation.png",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_physics_only_test.png",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_rmse_heatmap.png",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_r2_heatmap.png",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_lag_heatmap.png",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_test_1200s_f1p0.png",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_test_1200s_f0p1.png",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_test_1200s_f0p03.png",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_baseline_comparison.png",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_lambda_sensitivity.png",
+            "passed": true
+        },
+        {
+            "name": "figures\\part3_physics_tradeoff.png",
+            "passed": true
+        },
+        {
+            "name": "P1 parameters frozen",
+            "passed": true
+        },
+        {
+            "name": "Total experiments = 45",
+            "passed": true
+        },
+        {
+            "name": "All 45 combinations unique",
+            "passed": true
+        },
+        {
+            "name": "Exact required experiment grid",
+            "passed": true
+        },
+        {
+            "name": "Total configurations = 15",
+            "passed": true
+        },
+        {
+            "name": "Three seeds per configuration",
+            "passed": true
+        },
+        {
+            "name": "All validation losses finite",
+            "passed": true
+        },
+        {
+            "name": "P1 frozen in all experiments",
+            "passed": true
+        },
+        {
+            "name": "No test optimization recorded",
+            "passed": true
+        },
+        {
+            "name": "Fraction 1: correct validation lambda",
+            "passed": true
+        },
+        {
+            "name": "Fraction 1: three seeds recorded",
+            "passed": true
+        },
+        {
+            "name": "Fraction 1: validation mean consistent",
+            "passed": true
+        },
+        {
+            "name": "Fraction 0.1: correct validation lambda",
+            "passed": true
+        },
+        {
+            "name": "Fraction 0.1: three seeds recorded",
+            "passed": true
+        },
+        {
+            "name": "Fraction 0.1: validation mean consistent",
+            "passed": true
+        },
+        {
+            "name": "Fraction 0.03: correct validation lambda",
+            "passed": true
+        },
+        {
+            "name": "Fraction 0.03: three seeds recorded",
+            "passed": true
+        },
+        {
+            "name": "Fraction 0.03: validation mean consistent",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p0_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p001_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p01_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p1_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l1p0_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p0_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p001_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p01_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p1_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l1p0_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p0_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p001_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p01_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p1_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l1p0_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p0_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p001_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p01_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p1_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l1p0_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p0_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p001_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p01_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p1_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l1p0_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p0_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p001_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p01_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p1_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l1p0_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p0_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p001_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p01_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p1_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l1p0_s2026: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p0_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p001_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p01_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p1_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l1p0_s2027: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p0_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p001_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p01_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p1_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l1p0_s2028: checkpoint and labels",
+            "passed": true
+        },
+        {
+            "name": "Test timestamps match",
+            "passed": true
+        },
+        {
+            "name": "Test reference matches",
+            "passed": true
+        },
+        {
+            "name": "Test samples = 17983",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p0_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p0_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p0_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p001_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p001_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p001_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p01_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p01_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p01_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p1_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p1_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p1_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l1p0_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l1p0_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l1p0_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p0_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p0_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p0_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p001_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p001_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p001_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p01_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p01_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p01_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p1_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p1_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p1_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l1p0_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l1p0_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l1p0_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p0_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p0_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p0_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p001_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p001_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p001_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p01_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p01_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p01_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p1_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p1_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p1_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l1p0_s2026: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l1p0_s2027: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l1p0_s2028: prediction metrics",
+            "passed": true
+        },
+        {
+            "name": "p2_f1p0_l0p0_s2026: checkpoint prediction reproducibility",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p1_l0p0_s2026: checkpoint prediction reproducibility",
+            "passed": true
+        },
+        {
+            "name": "p2_f0p03_l0p0_s2026: checkpoint prediction reproducibility",
+            "passed": true
+        },
+        {
+            "name": "JSON contains all 15 configurations and physics-only",
+            "passed": true
+        },
+        {
+            "name": "1_0: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "1_0.001: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "1_0.01: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "1_0.1: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "1_1: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "0.1_0: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "0.1_0.001: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "0.1_0.01: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "0.1_0.1: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "0.1_1: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "0.03_0: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "0.03_0.001: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "0.03_0.01: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "0.03_0.1: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "0.03_1: mean and SD consistent",
+            "passed": true
+        },
+        {
+            "name": "Physics-only RMSE consistent",
+            "passed": true
+        },
+        {
+            "name": "Physics-only R2 consistent",
+            "passed": true
+        },
+        {
+            "name": "Test physics residual available",
+            "passed": true
+        },
+        {
+            "name": "45 individual test evaluations",
+            "passed": true
+        },
+        {
+            "name": "15 aggregated test configurations",
+            "passed": true
+        },
+        {
+            "name": "Report table: 15 configurations + physics-only",
+            "passed": true
+        }
+    ],
+    "neural_network_retrained": false,
+    "test_used_for_model_selection": false
+}

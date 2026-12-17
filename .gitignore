@@ -1,0 +1,51 @@
+﻿
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Temporary files
+.temp/
+*.tmp
+*.log
+
+# Raw datasets and cache
+/data/
+
+# Frontend dependencies
+node_modules/
+dist/
+
+# Rust and Tauri build
+target/
+*.exe
+*.msi
+*.dll
+*.pdb
+
+# Duplicate archives
+/DASHBOARD.zip
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# LaTeX temporary files
+*.aux
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+

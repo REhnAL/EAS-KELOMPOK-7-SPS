@@ -1,0 +1,23 @@
+{
+    "gas_id": 1,
+    "lambda_phys": 0.1,
+    "gamma": 0.01,
+    "seed": 2026,
+    "steps": 600,
+    "best_step": 80,
+    "initial_validation_loss": 0.8845704197883606,
+    "best_validation_loss": 0.021297547966241837,
+    "train_samples": 203,
+    "validation_samples": 51,
+    "unlabeled_samples_used": 2311,
+    "late_batch_concentration_labels_used": false,
+    "experiment": "bonus_g1_physics_informed_s2026",
+    "model_type": "physics_informed",
+    "gas_name": "Ethanol",
+    "validation_log_rmse": 0.15535569710285335,
+    "validation_rmse_ppm": 79.68085365162558,
+    "validation_mae_ppm": 24.153189156464347,
+    "validation_relative_rmse_percent": 18.149170730520016,
+    "drift_smoothness": 0.0022426126524806023,
+    "checkpoint": "models\\bonus_g1_physics_informed_s2026.pt"
+}

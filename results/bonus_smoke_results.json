@@ -1,0 +1,16 @@
+{
+    "gas_id": 1,
+    "lambda_phys": 0.1,
+    "gamma": 0.01,
+    "seed": 2026,
+    "steps": 400,
+    "best_step": 80,
+    "initial_validation_loss": 0.8845704197883606,
+    "best_validation_loss": 0.021297547966241837,
+    "train_samples": 203,
+    "validation_samples": 51,
+    "unlabeled_samples_used": 2311,
+    "late_batch_concentration_labels_used": false,
+    "batch1_reference": true,
+    "validation_improved": true
+}

@@ -1,0 +1,4 @@
+exp,gas,ace_conc,eth_conc,sample_label
+102,ethanol,0.0,1.0,exp102_ace0_eth1
+100,air,0.0,0.0,exp100_ace0_eth0
+103,acetone,0.3,0.0,exp103_ace0.3_eth0

@@ -1,0 +1,24 @@
+{
+    "evaluated_models": 36,
+    "evaluation_samples": 12221,
+    "evaluation_batches": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+    ],
+    "prediction_records": 73326,
+    "valid_gas_batch_combinations": 45,
+    "physics_improved_combinations": 25,
+    "physics_worse_combinations": 20,
+    "relative_rmse_definition": "100 * sqrt(mean(((predicted-actual)/actual)^2))",
+    "late_batch_features_used_in_physics_training": true,
+    "late_batch_labels_used_in_training": false,
+    "model_retrained": false,
+    "evaluation_type": "transductive",
+    "elapsed_seconds": 4.791080474853516
+}

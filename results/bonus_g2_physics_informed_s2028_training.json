@@ -1,0 +1,23 @@
+{
+    "gas_id": 2,
+    "lambda_phys": 0.1,
+    "gamma": 0.01,
+    "seed": 2028,
+    "steps": 600,
+    "best_step": 600,
+    "initial_validation_loss": 0.8075154423713684,
+    "best_validation_loss": 0.016924701631069183,
+    "train_samples": 345,
+    "validation_samples": 87,
+    "unlabeled_samples_used": 2494,
+    "late_batch_concentration_labels_used": false,
+    "experiment": "bonus_g2_physics_informed_s2028",
+    "model_type": "physics_informed",
+    "gas_name": "Ethylene",
+    "validation_log_rmse": 0.13122266043103517,
+    "validation_rmse_ppm": 14.959054504149858,
+    "validation_mae_ppm": 8.242498224011594,
+    "validation_relative_rmse_percent": 19.054904582622093,
+    "drift_smoothness": 0.03201597183942795,
+    "checkpoint": "models\\bonus_g2_physics_informed_s2028.pt"
+}

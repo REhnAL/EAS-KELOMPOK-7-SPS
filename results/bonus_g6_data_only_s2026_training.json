@@ -1,0 +1,23 @@
+{
+    "gas_id": 6,
+    "lambda_phys": 0.0,
+    "gamma": 0.0,
+    "seed": 2026,
+    "steps": 600,
+    "best_step": 600,
+    "initial_validation_loss": 0.5379894971847534,
+    "best_validation_loss": 0.013719424605369568,
+    "train_samples": 63,
+    "validation_samples": 16,
+    "unlabeled_samples_used": 0,
+    "late_batch_concentration_labels_used": false,
+    "experiment": "bonus_g6_data_only_s2026",
+    "model_type": "data_only",
+    "gas_name": "Toluene",
+    "validation_log_rmse": 0.09343060722719894,
+    "validation_rmse_ppm": 5.684655552604896,
+    "validation_mae_ppm": 4.1038178603696105,
+    "validation_relative_rmse_percent": 9.460659674442658,
+    "drift_smoothness": null,
+    "checkpoint": "models\\bonus_g6_data_only_s2026.pt"
+}

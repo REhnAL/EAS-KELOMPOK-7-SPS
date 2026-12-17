@@ -1,0 +1,23 @@
+{
+    "gas_id": 5,
+    "lambda_phys": 0.0,
+    "gamma": 0.0,
+    "seed": 2027,
+    "steps": 600,
+    "best_step": 500,
+    "initial_validation_loss": 0.9298128485679626,
+    "best_validation_loss": 0.021444350481033325,
+    "train_samples": 482,
+    "validation_samples": 120,
+    "unlabeled_samples_used": 0,
+    "late_batch_concentration_labels_used": false,
+    "experiment": "bonus_g5_data_only_s2027",
+    "model_type": "data_only",
+    "gas_name": "Acetone",
+    "validation_log_rmse": 0.08018634705008502,
+    "validation_rmse_ppm": 14.169934278983662,
+    "validation_mae_ppm": 5.415493871844519,
+    "validation_relative_rmse_percent": 6.880687211529185,
+    "drift_smoothness": null,
+    "checkpoint": "models\\bonus_g5_data_only_s2027.pt"
+}

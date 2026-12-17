@@ -1,0 +1,23 @@
+{
+    "gas_id": 3,
+    "lambda_phys": 0.0,
+    "gamma": 0.0,
+    "seed": 2028,
+    "steps": 600,
+    "best_step": 540,
+    "initial_validation_loss": 1.0053761005401611,
+    "best_validation_loss": 0.0029944279231131077,
+    "train_samples": 146,
+    "validation_samples": 37,
+    "unlabeled_samples_used": 0,
+    "late_batch_concentration_labels_used": false,
+    "experiment": "bonus_g3_data_only_s2028",
+    "model_type": "data_only",
+    "gas_name": "Ammonia",
+    "validation_log_rmse": 0.040350560611174535,
+    "validation_rmse_ppm": 18.08521934191005,
+    "validation_mae_ppm": 11.44855124381613,
+    "validation_relative_rmse_percent": 3.868242863235407,
+    "drift_smoothness": null,
+    "checkpoint": "models\\bonus_g3_data_only_s2028.pt"
+}

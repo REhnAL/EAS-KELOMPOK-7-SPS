@@ -1,0 +1,58 @@
+{
+    "method": "pointwise nonnegative physics inversion",
+    "neural_network": false,
+    "p1_frozen": true,
+    "gas_order": [
+        "CO",
+        "C2H4"
+    ],
+    "steps_per_initial_guess": 300,
+    "initial_guess_count": 3,
+    "synthetic_normalized_max_error": 2.0345052575976297e-07,
+    "labels_used_for_inversion": false,
+    "test_used_for_optimization": false,
+    "metrics": {
+        "validation": {
+            "rmse_ppm": [
+                28.583294465721902,
+                2.1000430054312362
+            ],
+            "mae_ppm": [
+                15.57938490741996,
+                1.3513882649875448
+            ],
+            "bias_ppm": [
+                -2.348035127865124,
+                0.37629946907943457
+            ],
+            "r2": [
+                0.9560946692968332,
+                0.8359154130796744
+            ],
+            "mean_physics_objective": 1.2833181619644165,
+            "median_physics_objective": 1.19476318359375,
+            "samples": 4456
+        },
+        "test": {
+            "rmse_ppm": [
+                77.15021312063696,
+                3.8948054784470183
+            ],
+            "mae_ppm": [
+                41.24357027252097,
+                1.8743967451699144
+            ],
+            "bias_ppm": [
+                -27.100456576344143,
+                1.1259027044404444
+            ],
+            "r2": [
+                0.7344111019784085,
+                0.4956500278175737
+            ],
+            "mean_physics_objective": 1.7213728427886963,
+            "median_physics_objective": 1.6734675168991089,
+            "samples": 17983
+        }
+    }
+}

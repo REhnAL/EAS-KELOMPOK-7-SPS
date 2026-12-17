@@ -1,0 +1,24 @@
+{
+    "passed_checks": 139,
+    "failed_checks": 0,
+    "total_checks": 139,
+    "training_experiments": 36,
+    "evaluation_samples": 12221,
+    "prediction_records": 73326,
+    "valid_gas_batch_combinations": 45,
+    "physics_improved_combinations": 25,
+    "physics_worse_combinations": 20,
+    "physics_improved_gases": 3,
+    "physics_improved_batches": 6,
+    "ambiguity": {
+        "maximum_invariance_error": 1.7763568394002505e-15,
+        "ambiguity_verified": true,
+        "early_labels_preserved": true,
+        "batch1_reference_preserved": true,
+        "batch10_concentration_multiplier": 2.225540928492468
+    },
+    "late_batch_labels_used_in_training": false,
+    "model_retrained": false,
+    "evaluation_type": "transductive",
+    "validation_passed": true
+}

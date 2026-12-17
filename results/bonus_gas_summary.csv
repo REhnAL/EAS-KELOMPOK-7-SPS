@@ -1,0 +1,7 @@
+gas_id,gas_name,samples,minimum_ppm,maximum_ppm,unique_concentrations
+1,Ethanol,2565,2.5,600.0,35
+2,Ethylene,2926,2.5,300.0,38
+3,Ammonia,1641,2.5,1000.0,44
+4,Acetaldehyde,1936,2.5,300.0,37
+5,Acetone,3009,10.0,1000.0,47
+6,Toluene,1833,1.0,230.0,32

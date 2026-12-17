@@ -1,0 +1,35 @@
+{
+    "1": {
+        "best_lambda": 0.0,
+        "mean_validation_loss": 0.0007450560418268045,
+        "std_validation_loss": 0.00013124391558026765,
+        "selection_metric": "mean normalized validation MSE",
+        "seeds": [
+            2026,
+            2027,
+            2028
+        ]
+    },
+    "0.1": {
+        "best_lambda": 0.1,
+        "mean_validation_loss": 0.005383925201992194,
+        "std_validation_loss": 0.0003899637670779534,
+        "selection_metric": "mean normalized validation MSE",
+        "seeds": [
+            2026,
+            2027,
+            2028
+        ]
+    },
+    "0.03": {
+        "best_lambda": 1.0,
+        "mean_validation_loss": 0.005822695015619199,
+        "std_validation_loss": 0.000250244515322193,
+        "selection_metric": "mean normalized validation MSE",
+        "seeds": [
+            2026,
+            2027,
+            2028
+        ]
+    }
+}

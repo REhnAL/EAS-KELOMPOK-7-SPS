@@ -1,0 +1,1115 @@
+{
+    "part": 4,
+    "status": "PASS",
+    "total_checks": 267,
+    "passed_checks": 267,
+    "failed_checks": 0,
+    "scientific_warning_count": 7,
+    "checks": [
+        {
+            "check": "results/part4_preprocess_exp102.json",
+            "passed": true
+        },
+        {
+            "check": "results/part4_architecture_tests.json",
+            "passed": true
+        },
+        {
+            "check": "results/part4_smoke_summary.json",
+            "passed": true
+        },
+        {
+            "check": "results/part4_tau_sensitivity_smoke.json",
+            "passed": true
+        },
+        {
+            "check": "results/part4_tau_sensitivity_smoke.csv",
+            "passed": true
+        },
+        {
+            "check": "results/part4_selected_samples.csv",
+            "passed": true
+        },
+        {
+            "check": "results/part4_lambda_comparison.csv",
+            "passed": true
+        },
+        {
+            "check": "results/part4_tau_cv.csv",
+            "passed": true
+        },
+        {
+            "check": "results/part4_cross_class_summary.csv",
+            "passed": true
+        },
+        {
+            "check": "results/part4_cross_class_summary.json",
+            "passed": true
+        },
+        {
+            "check": "results/part4_tau_sensitivity_full.csv",
+            "passed": true
+        },
+        {
+            "check": "results/part4_tau_sensitivity_full_sensors.csv",
+            "passed": true
+        },
+        {
+            "check": "results/part4_tau_sensitivity_full.json",
+            "passed": true
+        },
+        {
+            "check": "results/part4_results.json",
+            "passed": true
+        },
+        {
+            "check": "figures/part4_fir_response_exp102.png",
+            "passed": true
+        },
+        {
+            "check": "figures/part4_decimation_exp102.png",
+            "passed": true
+        },
+        {
+            "check": "figures/part4_normalized_exp102.png",
+            "passed": true
+        },
+        {
+            "check": "figures/part4_smoke_fit.png",
+            "passed": true
+        },
+        {
+            "check": "figures/part4_smoke_loss.png",
+            "passed": true
+        },
+        {
+            "check": "figures/part4_lambda_comparison.png",
+            "passed": true
+        },
+        {
+            "check": "figures/part4_tau_cross_class.png",
+            "passed": true
+        },
+        {
+            "check": "figures/part4_tau_cv.png",
+            "passed": true
+        },
+        {
+            "check": "figures/part4_tau_mean_sd.png",
+            "passed": true
+        },
+        {
+            "check": "figures/part4_cross_class_metrics.png",
+            "passed": true
+        },
+        {
+            "check": "figures/part4_tau_sensitivity_full.png",
+            "passed": true
+        },
+        {
+            "check": "Autograd analytic test",
+            "passed": true
+        },
+        {
+            "check": "Analytic ODE test",
+            "passed": true
+        },
+        {
+            "check": "FourierNet sensor output",
+            "passed": true
+        },
+        {
+            "check": "FourierNet latent output",
+            "passed": true
+        },
+        {
+            "check": "Architecture: nonnegative latent",
+            "passed": true
+        },
+        {
+            "check": "Architecture: tau constraint",
+            "passed": true
+        },
+        {
+            "check": "Architecture: K1 scale constraint",
+            "passed": true
+        },
+        {
+            "check": "Architecture: residual dimensions",
+            "passed": true
+        },
+        {
+            "check": "Architecture: derivative dimensions",
+            "passed": true
+        },
+        {
+            "check": "Architecture: finite residual",
+            "passed": true
+        },
+        {
+            "check": "Exactly three selected samples",
+            "passed": true
+        },
+        {
+            "check": "Distinct concentration classes",
+            "passed": true
+        },
+        {
+            "check": "Distinct experiment IDs",
+            "passed": true
+        },
+        {
+            "check": "Final JSON sample labels",
+            "passed": true
+        },
+        {
+            "check": "exp102_ace0_eth1: final JSON schema",
+            "passed": true
+        },
+        {
+            "check": "Exp 102: preprocessing cache",
+            "passed": true
+        },
+        {
+            "check": "Exp 102: 1500 samples",
+            "passed": true
+        },
+        {
+            "check": "Exp 102: 16 sensors",
+            "passed": true
+        },
+        {
+            "check": "Exp 102: 5 Hz sampling",
+            "passed": true
+        },
+        {
+            "check": "Exp 102: finite data",
+            "passed": true
+        },
+        {
+            "check": "Exp 102: positive scales",
+            "passed": true
+        },
+        {
+            "check": "Exp 102: normalization reconstruction",
+            "passed": true
+        },
+        {
+            "check": "Exp 102: normalized peak amplitude",
+            "passed": true
+        },
+        {
+            "check": "Exp 102: FIR symmetry",
+            "passed": true
+        },
+        {
+            "check": "Exp 102: FIR unit DC gain",
+            "passed": true
+        },
+        {
+            "check": "Exp 102: anti-alias attenuation >= 40 dB",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: p3_full_exp102_tau0p5_l0p1_training.json",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: p3_full_exp102_tau0p5_l0p1_frequency.json",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: p3_full_exp102_tau0p5_l0p1_predictions.npz",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: p3_full_exp102_tau0p5_l0p1.pt",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: p3_full_exp102_tau0p5_l0p1_history.csv",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: p3_full_exp102_tau0p5_l0p1_parameters.csv",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: p3_full_exp102_tau0p5_l0p1_frequency.csv",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: correct experiment ID",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: correct seed",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: correct training steps",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: correct lambda",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: correct tau minimum",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: sensor dimensions",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: latent dimensions",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: parameter dimensions",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: finite predictions",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: tau constraint",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: positive gains",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: K1 = 1",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: nonnegative latent",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: tau consistency",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: K consistency",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: RMSE reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: R2 reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: physics MSE reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: ODE residual identity",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: reference data consistency",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: checkpoint sensor prediction",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: checkpoint latent prediction",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: checkpoint parameters",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: measured ratio reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: theoretical ratio reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: latent amplitude reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: relative ratio error reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: spectral closure",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: final JSON tau",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: final JSON K",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: final JSON frequency",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: final JSON measured ratio",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: final JSON theory ratio",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: figure sensor_fits",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: figure latent_input",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: figure parameters",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: figure training",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: figure physics_residual",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: figure frequency_ratio",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: figure frequency_phase",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: figure frequency_spectrum",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: figure highpass_signals",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp102_tau0p5_l0p1: figure spectral_diagnostics",
+            "passed": true
+        },
+        {
+            "check": "exp100_ace0_eth0: final JSON schema",
+            "passed": true
+        },
+        {
+            "check": "Exp 100: preprocessing cache",
+            "passed": true
+        },
+        {
+            "check": "Exp 100: 1500 samples",
+            "passed": true
+        },
+        {
+            "check": "Exp 100: 16 sensors",
+            "passed": true
+        },
+        {
+            "check": "Exp 100: 5 Hz sampling",
+            "passed": true
+        },
+        {
+            "check": "Exp 100: finite data",
+            "passed": true
+        },
+        {
+            "check": "Exp 100: positive scales",
+            "passed": true
+        },
+        {
+            "check": "Exp 100: normalization reconstruction",
+            "passed": true
+        },
+        {
+            "check": "Exp 100: normalized peak amplitude",
+            "passed": true
+        },
+        {
+            "check": "Exp 100: FIR symmetry",
+            "passed": true
+        },
+        {
+            "check": "Exp 100: FIR unit DC gain",
+            "passed": true
+        },
+        {
+            "check": "Exp 100: anti-alias attenuation >= 40 dB",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: p3_full_exp100_tau0p5_l0p1_training.json",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: p3_full_exp100_tau0p5_l0p1_frequency.json",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: p3_full_exp100_tau0p5_l0p1_predictions.npz",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: p3_full_exp100_tau0p5_l0p1.pt",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: p3_full_exp100_tau0p5_l0p1_history.csv",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: p3_full_exp100_tau0p5_l0p1_parameters.csv",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: p3_full_exp100_tau0p5_l0p1_frequency.csv",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: correct experiment ID",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: correct seed",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: correct training steps",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: correct lambda",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: correct tau minimum",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: sensor dimensions",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: latent dimensions",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: parameter dimensions",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: finite predictions",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: tau constraint",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: positive gains",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: K1 = 1",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: nonnegative latent",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: tau consistency",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: K consistency",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: RMSE reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: R2 reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: physics MSE reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: ODE residual identity",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: reference data consistency",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: checkpoint sensor prediction",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: checkpoint latent prediction",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: checkpoint parameters",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: measured ratio reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: theoretical ratio reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: latent amplitude reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: relative ratio error reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: spectral closure",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: final JSON tau",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: final JSON K",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: final JSON frequency",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: final JSON measured ratio",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: final JSON theory ratio",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: figure sensor_fits",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: figure latent_input",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: figure parameters",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: figure training",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: figure physics_residual",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: figure frequency_ratio",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: figure frequency_phase",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: figure frequency_spectrum",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: figure highpass_signals",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp100_tau0p5_l0p1: figure spectral_diagnostics",
+            "passed": true
+        },
+        {
+            "check": "exp103_ace0.3_eth0: final JSON schema",
+            "passed": true
+        },
+        {
+            "check": "Exp 103: preprocessing cache",
+            "passed": true
+        },
+        {
+            "check": "Exp 103: 1500 samples",
+            "passed": true
+        },
+        {
+            "check": "Exp 103: 16 sensors",
+            "passed": true
+        },
+        {
+            "check": "Exp 103: 5 Hz sampling",
+            "passed": true
+        },
+        {
+            "check": "Exp 103: finite data",
+            "passed": true
+        },
+        {
+            "check": "Exp 103: positive scales",
+            "passed": true
+        },
+        {
+            "check": "Exp 103: normalization reconstruction",
+            "passed": true
+        },
+        {
+            "check": "Exp 103: normalized peak amplitude",
+            "passed": true
+        },
+        {
+            "check": "Exp 103: FIR symmetry",
+            "passed": true
+        },
+        {
+            "check": "Exp 103: FIR unit DC gain",
+            "passed": true
+        },
+        {
+            "check": "Exp 103: anti-alias attenuation >= 40 dB",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: p3_full_exp103_tau0p5_l0p1_training.json",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: p3_full_exp103_tau0p5_l0p1_frequency.json",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: p3_full_exp103_tau0p5_l0p1_predictions.npz",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: p3_full_exp103_tau0p5_l0p1.pt",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: p3_full_exp103_tau0p5_l0p1_history.csv",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: p3_full_exp103_tau0p5_l0p1_parameters.csv",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: p3_full_exp103_tau0p5_l0p1_frequency.csv",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: correct experiment ID",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: correct seed",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: correct training steps",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: correct lambda",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: correct tau minimum",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: sensor dimensions",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: latent dimensions",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: parameter dimensions",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: finite predictions",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: tau constraint",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: positive gains",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: K1 = 1",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: nonnegative latent",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: tau consistency",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: K consistency",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: RMSE reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: R2 reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: physics MSE reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: ODE residual identity",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: reference data consistency",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: checkpoint sensor prediction",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: checkpoint latent prediction",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: checkpoint parameters",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: measured ratio reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: theoretical ratio reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: latent amplitude reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: relative ratio error reproducibility",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: spectral closure",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: final JSON tau",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: final JSON K",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: final JSON frequency",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: final JSON measured ratio",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: final JSON theory ratio",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: figure sensor_fits",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: figure latent_input",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: figure parameters",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: figure training",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: figure physics_residual",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: figure frequency_ratio",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: figure frequency_phase",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: figure frequency_spectrum",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: figure highpass_signals",
+            "passed": true
+        },
+        {
+            "check": "p3_full_exp103_tau0p5_l0p1: figure spectral_diagnostics",
+            "passed": true
+        },
+        {
+            "check": "Cross-class tau matrix",
+            "passed": true
+        },
+        {
+            "check": "CV table sensor count",
+            "passed": true
+        },
+        {
+            "check": "Tau mean reproducibility",
+            "passed": true
+        },
+        {
+            "check": "Tau sample SD reproducibility",
+            "passed": true
+        },
+        {
+            "check": "CV reproducibility",
+            "passed": true
+        },
+        {
+            "check": "Mean CV reproducibility",
+            "passed": true
+        },
+        {
+            "check": "Median CV reproducibility",
+            "passed": true
+        },
+        {
+            "check": "Maximum CV reproducibility",
+            "passed": true
+        },
+        {
+            "check": "Minimum CV reproducibility",
+            "passed": true
+        },
+        {
+            "check": "Highest CV sensor",
+            "passed": true
+        },
+        {
+            "check": "Lowest CV sensor",
+            "passed": true
+        },
+        {
+            "check": "Three lambda configurations",
+            "passed": true
+        },
+        {
+            "check": "Exactly one selected lambda",
+            "passed": true
+        },
+        {
+            "check": "Selected lambda = 0.1",
+            "passed": true
+        },
+        {
+            "check": "Lambda 0.01: RMSE consistency",
+            "passed": true
+        },
+        {
+            "check": "Lambda 0.01: physics MSE consistency",
+            "passed": true
+        },
+        {
+            "check": "Lambda 0.01: frequency consistency",
+            "passed": true
+        },
+        {
+            "check": "Lambda 0.1: RMSE consistency",
+            "passed": true
+        },
+        {
+            "check": "Lambda 0.1: physics MSE consistency",
+            "passed": true
+        },
+        {
+            "check": "Lambda 0.1: frequency consistency",
+            "passed": true
+        },
+        {
+            "check": "Lambda 1.0: RMSE consistency",
+            "passed": true
+        },
+        {
+            "check": "Lambda 1.0: physics MSE consistency",
+            "passed": true
+        },
+        {
+            "check": "Lambda 1.0: frequency consistency",
+            "passed": true
+        },
+        {
+            "check": "Three minimum tau configurations",
+            "passed": true
+        },
+        {
+            "check": "Sensitivity tau matrix",
+            "passed": true
+        },
+        {
+            "check": "Sensitivity: finite parameters",
+            "passed": true
+        },
+        {
+            "check": "Tau min 0.1: physical constraint",
+            "passed": true
+        },
+        {
+            "check": "Tau min 0.1: parameter consistency",
+            "passed": true
+        },
+        {
+            "check": "Tau min 0.1: mean tau consistency",
+            "passed": true
+        },
+        {
+            "check": "Tau min 0.1: RMSE consistency",
+            "passed": true
+        },
+        {
+            "check": "Tau min 0.1: frequency consistency",
+            "passed": true
+        },
+        {
+            "check": "Tau min 0.5: physical constraint",
+            "passed": true
+        },
+        {
+            "check": "Tau min 0.5: parameter consistency",
+            "passed": true
+        },
+        {
+            "check": "Tau min 0.5: mean tau consistency",
+            "passed": true
+        },
+        {
+            "check": "Tau min 0.5: RMSE consistency",
+            "passed": true
+        },
+        {
+            "check": "Tau min 0.5: frequency consistency",
+            "passed": true
+        },
+        {
+            "check": "Tau min 2.0: physical constraint",
+            "passed": true
+        },
+        {
+            "check": "Tau min 2.0: parameter consistency",
+            "passed": true
+        },
+        {
+            "check": "Tau min 2.0: mean tau consistency",
+            "passed": true
+        },
+        {
+            "check": "Tau min 2.0: RMSE consistency",
+            "passed": true
+        },
+        {
+            "check": "Tau min 2.0: frequency consistency",
+            "passed": true
+        },
+        {
+            "check": "Sensitivity sensor table consistency",
+            "passed": true
+        }
+    ],
+    "scientific_warnings": [
+        {
+            "warning": "p3_full_exp102_tau0p5_l0p1: tau convergence",
+            "message": "Mean tau tail change = 5.313%"
+        },
+        {
+            "warning": "p3_full_exp102_tau0p5_l0p1: frequency consistency",
+            "message": "Mean relative ratio error = 125.036%"
+        },
+        {
+            "warning": "p3_full_exp100_tau0p5_l0p1: tau convergence",
+            "message": "Mean tau tail change = 18.138%"
+        },
+        {
+            "warning": "p3_full_exp100_tau0p5_l0p1: frequency consistency",
+            "message": "Mean relative ratio error = 331399.183%"
+        },
+        {
+            "warning": "p3_full_exp100_tau0p5_l0p1: weak latent excitation",
+            "message": "Amplitude at fb = 2.983740e-05; ratio may be ill-conditioned"
+        },
+        {
+            "warning": "p3_full_exp103_tau0p5_l0p1: tau convergence",
+            "message": "Mean tau tail change = 8.693%"
+        },
+        {
+            "warning": "p3_full_exp103_tau0p5_l0p1: frequency consistency",
+            "message": "Mean relative ratio error = 65.922%"
+        }
+    ],
+    "selected_lambda": 0.1,
+    "selected_tau_min": 0.5,
+    "sample_count": 3,
+    "sensor_count": 16,
+    "mean_cv_percent": 51.846142411969424,
+    "retraining_performed": false,
+    "evaluation_type": "Implementation and reproducibility validation, not proof of physical model correctness"
+}

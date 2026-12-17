@@ -1,0 +1,16 @@
+{
+    "model_name": "p1_smoke",
+    "seed": 2026,
+    "window": 120,
+    "batch_size": 32,
+    "asymmetric": true,
+    "use_chamber": true,
+    "transport_delay_s": 0.0,
+    "guard_s": 22,
+    "initial_validation_loss": 0.19013492400581772,
+    "best_validation_loss": 0.045668954482755146,
+    "best_step": 100,
+    "training_steps": 100,
+    "elapsed_seconds": 4.821028700011084,
+    "checkpoint": "models\\p1_smoke.pt"
+}

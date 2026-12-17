@@ -1,0 +1,23 @@
+{
+    "gas_id": 4,
+    "lambda_phys": 0.0,
+    "gamma": 0.0,
+    "seed": 2026,
+    "steps": 600,
+    "best_step": 600,
+    "initial_validation_loss": 0.8046579957008362,
+    "best_validation_loss": 0.0007558210054412484,
+    "train_samples": 111,
+    "validation_samples": 28,
+    "unlabeled_samples_used": 0,
+    "late_batch_concentration_labels_used": false,
+    "experiment": "bonus_g4_data_only_s2026",
+    "model_type": "data_only",
+    "gas_name": "Acetaldehyde",
+    "validation_log_rmse": 0.019674257242179062,
+    "validation_rmse_ppm": 2.606569003505659,
+    "validation_mae_ppm": 1.9123833058815989,
+    "validation_relative_rmse_percent": 1.966761100432789,
+    "drift_smoothness": null,
+    "checkpoint": "models\\bonus_g4_data_only_s2026.pt"
+}
